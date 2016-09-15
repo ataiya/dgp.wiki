@@ -35,6 +35,7 @@ Allow me to digress for a moment. In general, Windows C/C++ libraries are distri
 
 ### Their Purposes
 * The include files allow you to `#include` the interface to use the library from your code.
+    * Some libraries are "header-only", which means that their code is fully contained in their headers, and no static or dynamic library is needed.
 * The static libraries are passed to the linker at compilation time and allow the functions used in your code to be matched to the library's function definitions.
 * The dynamic libraries provide the implementation of the functions, which are loaded at runtime, and must be present in the working directory of your executable.
 
