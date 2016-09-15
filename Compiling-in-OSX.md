@@ -16,7 +16,6 @@ brew install glew
 brew install eigen
 brew install pkgconfig
 brew install glfw3
-brew install gcc5
 ~~~
 
 # Compiling the Code
