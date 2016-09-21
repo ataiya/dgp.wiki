@@ -10,13 +10,13 @@ sudo apt-get install libglew-dev
 sudo apt-get install libglfw3-dev
 ```
 
-# Compiling the Code
+# Compiling and running the Code
 First, in a terminal, enter the following:
 
 ```
 user@host:~$ git clone https://github.com/ataiya/dgp.git
-user@host:~$ mkdir dgp-build
-user@host:~$ cd dgp-build
-user@host:~/dgp-build$ cmake ../dgp
-user@host:~/dgp-build$ make -j4
+user@host:~$ mkdir dgp-build && cd dgp-build               % shadow-build folder
+user@host:~/dgp-build$ cmake ../dgp                        % assembles the build system
+user@host:~/dgp-build$ make -j4                            % compiles the program 
+user@host:~/dgp-build$ ./hw0_cpp/hw0_cpp                   % executes the helloworld
 ```
