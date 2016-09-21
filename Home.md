@@ -8,9 +8,12 @@ Note the ```CMakeLists.txt``` file that you need to open is the one in the root 
 
 ```
 ~: git clone https://github.com/ataiya/dgp.git
-~: cd dgp 
-~/dgp: open -a "Qt Creator" CMakeLists.txt 
-~/dgp: qtcreator CMakeLists.txt
+```
+
+You can then open your project in the QtCreator IDE with:
+```
+~/dgp: open -a "Qt Creator" dgp/CMakeLists.txt 
+~/dgp: qtcreator dgp/CMakeLists.txt
 ```
 
 - Run the CMake UI (will be w/o errors)
