@@ -7,6 +7,12 @@ Due to the nature of the different Linux distros, there is no universal way of i
 * [Eigen](http://eigen.tuxfamily.org/index.php?title=Main_Page): vector and matrix library.
 * [GLFW3](http://www.glfw.org/): used for windowing and OpenGL contexts.
 
+GLFW3 is available in apt-get!! 
+```
+sudo apt-get install libglfw3-dev
+```
+
+
 # Compiling the Code
 First, in a terminal, enter the following:
 
