@@ -30,5 +30,5 @@ This assignment has been adapted from a number of sources, including material fr
 2. Michael Garland and Paul S. Heckbert. "Surface Simplification Using Quadric Error Metrics", SIGGRAPH 1997 [(PDF)](http://www.cs.cmu.edu/~./garland/quadrics/quadrics.html)
 3. Hughes Hoppe "Progressive Meshes", SIGGRAPH 1996 [(PDF)](http://research.microsoft.com/en-us/um/people/hoppe/proj/pm)
 4. David Luebke, Benjamin Watson, Cohen Jonathan, Martin Reddy and Amitabh Varshney. "Level of Detail for 3D Graphics", Elsevier Science 2002 [(LINK)](http://dl.acm.org/citation.cfm?id=863276)
-5. David Salinas, Florent Lafarge, Pierre Alliez. "Structure-Aware Mesh Decimation", Computer Graphics Forum, 2015 [(PDF)](https://hal.inria.fr/hal-01111203)
-6. David Cohen-Steiner, Pierre Alliez, Mathieu Desbrun, "Variational Shape Approximation", TOG'04 [(PDF)](lvelho.impa.br/ss04/lectures/var_sha_app.pdf)
+5. David Cohen-Steiner, Pierre Alliez, Mathieu Desbrun, "Variational Shape Approximation", TOG'04 [(PDF)](lvelho.impa.br/ss04/lectures/var_sha_app.pdf)
+6. David Salinas, Florent Lafarge, Pierre Alliez. "Structure-Aware Mesh Decimation", Computer Graphics Forum, 2015 [(PDF)](https://hal.inria.fr/hal-01111203)
