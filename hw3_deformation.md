@@ -13,7 +13,7 @@ You can see a video of ARAP in action on [YouTube](https://www.youtube.com/watch
 ## Academic honesty and README.txt
 For an example of some of the ideas involved and what you can achieve, you can download code and demos [4]. Clearly, it would be wrong to simply (or otherwise) copy code from those or other sources, though I have no objection to your looking at the source code in them for *inspiration or understanding*. Part of your task is to figure out how best to present your results, your README file will contain a brief description. Failure to fully document the results of your program will make the graders very unhappy. Being honest, **noting what works and what doesn’t work for all the features** will make the assignment much easier to grade (and the grader happier).
 
-## Advanced tasks (optional)
+## Advanced tasks (optional for undergrads)
 * Extend the UI to a 3D mesh.
 * Add a rotation widget (see ARAP video).
 * Allow programmatically selecting handle and constraint vertices (see ARAP video).
