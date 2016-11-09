@@ -18,9 +18,6 @@ For an example of some of the ideas involved and what you can achieve, you can d
 * Add a rotation widget (see ARAP video).
 * Allow programmatically selecting handle and constraint vertices (see ARAP video).
 
-## Acknowledgements
-This assignment has been adapted from a number of sources, including material from Ravi Ramamoorthi (UC Berkeley), Mario Botsch (Bielefeld), Szymon Rusinkiewicz (Princeton), Igor Guskov (Caltech) and Mark Pauly (EPFL).
-
 ## References
 1. Chapter 9 of Botsch et al. "Polygonal Mesh Processing", AK Peters 2010 
 2. Mario Botsch, Olga Sorkine. "On Linear Variational Surface Deformation Methods", TOG'08 [(LINK)](http://dl.acm.org/citation.cfm?id=1320845)
